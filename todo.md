@@ -5,4 +5,10 @@
 ```from dataclasses import dataclass```
 Tasks for when I pick it up next:
 1. Move onto tax offices, stations, businesses
-2. Add in surprise taxes/refunds
+~~2. Add in surprise taxes/refunds
+
+
+25/12/2026
+1. Find logic for bidding
+2. Find logic for trading
+3. Encapsulation

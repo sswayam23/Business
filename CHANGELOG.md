@@ -5,3 +5,8 @@
 4. Finished the code for the `TrainStation` class' `init` function.
 
 Did not do a lot honestly but did something
+
+
+# 25 December 2026
+1. Added encapsulation for debiting amount when buying properties.
+2. Added in the bidding and trading functions, need to add in the logic though.
